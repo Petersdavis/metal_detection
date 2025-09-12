@@ -52,7 +52,40 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "copper_edge_clearance|114015209|72558271|10d2256b-b176-4696-94dd-7dbe2098ff91|17e45003-8cc3-42a9-954c-b7cc92cea4da",
+          ""
+        ],
+        [
+          "copper_edge_clearance|118515209|68508271|acc49627-15fd-4598-a831-fac0de9fa51b|784cf796-5f0a-4f3f-83fd-125d9f39d43f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|88565114|80001883|3214d8ab-d1ff-4fc0-938c-6e64c71eb1b0|fb3475c2-9dbb-4aff-8731-9d9eab25ba0a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|92065114|80001883|d3d14a09-5b86-450f-94be-392cde1063f8|8fd7ff59-9051-4818-b778-76238a534787",
+          ""
+        ],
+        [
+          "hole_clearance|201185000|79375000|2a1daffe-54e5-4d0b-9814-f3d81bbd7f03|d7f5ff0a-657a-4f60-a41f-4b6e8590ac87",
+          ""
+        ],
+        [
+          "hole_clearance|201185000|83625000|ccd8ae48-c059-45e7-902e-a6575ca2d794|e7527b0d-2ba3-4c9c-9a5b-bb0d41dbed5b",
+          ""
+        ],
+        [
+          "hole_clearance|202197500|80087500|2a1daffe-54e5-4d0b-9814-f3d81bbd7f03|00c85ee1-6f8b-4882-b17d-40d3ec9229be",
+          ""
+        ],
+        [
+          "hole_clearance|202197500|82912500|ccd8ae48-c059-45e7-902e-a6575ca2d794|e994003a-2fc3-46f2-b067-473bf075e238",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
